@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIS Club - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+   
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header class="main-header">
+        <div class="container">
+            <div class="logo-container">
+                <img src="/Images/club logo 2.jpg" alt="cis club logo" class="">
+                <h1 class="logo"><a href="index.html"></a></h1>
+            </div>
+            
+            <button class="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-users"></i> About</a></li>
+                    <li><a href="events.html"><i class="fas fa-calendar-alt"></i> Events</a></li>
+                    <li><a href="join.html"><i class="fas fa-user-plus"></i> Join</a></li>
+                    <li><a href="resources.html"><i class="fas fa-book"></i> Resources</a></li>
+                    <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-slider" aria-label="Hero image slider">
+        <div class="slider-container">
+            <div class="slide active" style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('/Images/Club\ logo.jpg');">
+                <div class="slide-content">
+                    <h2>Welcome to CIS Club</h2>
+                    <p>Connecting students passionate about computing and information systems</p>
+                    <a href="join.html" class="btn btn-primary">Join Now</a>
+                </div>
+            </div>
+            <div class="slide" style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('/Images/Club\ Cover.png');">
+                <div class="slide-content">
+                    <h2>Upcoming Hackathon</h2>
+                    <p>Join our annual coding competition with amazing prizes</p>
+                    <a href="events.html" class="btn btn-primary">Learn More</a>
+                </div>
+            </div>
+            <div class="slide" style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('/Images/aifest.jpg');">
+                <div class="slide-content">
+                    <h2>Networking Events</h2>
+                    <p>Connect with industry professionals and alumni</p>
+                    <a href="events.html" class="btn btn-primary">View Events</a>
+                </div>
+            </div>
+            
+            <button class="slider-control prev" aria-label="Previous slide">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="slider-control next" aria-label="Next slide">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            
+            <div class="slider-indicators">
+                <button class="indicator active" aria-label="Go to slide 1"></button>
+                <button class="indicator" aria-label="Go to slide 2"></button>
+                <button class="indicator" aria-label="Go to slide 3"></button>
+            </div>
+        </div>
+    </section>
+
+    <main id="main-content" class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb navigation">
+            <ol>
+                <li><a href="index.html">Home</a></li>
+                <li>Current page</li>
+            </ol>
+        </nav>
+        
+        <section class="featured-event" aria-labelledby="featured-event-heading">
+            <div class="section-header">
+                <h2 id="featured-event-heading">Featured Event</h2>
+                <p>Check out our upcoming highlight</p>
+            </div>
+            <div class="featured-card">
+                <div class="featured-card-image">
+                    <img src="/Images/aifest.jpg" alt="Students working together on a coding project">
+                </div>
+                <div class="featured-card-content">
+                    <h3>AI FEST 2025</h3>
+                    <p class="event-date"><i class="far fa-calendar"></i> November 25, 2025 | 2:00 PM - 5:00 PM</p>
+                    <p class="event-location"><i class="fas fa-map-marker-alt"></i> AI Lab , Room G25</p>
+                    <p>Join us for our annual coding workshop where you'll learn the fundamentals of web development, including HTML, CSS, and JavaScript. Perfect for beginners and intermediate developers looking to enhance their skills.</p>
+                    <a href="events.html" class="btn btn-secondary">View All Events</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section" aria-labelledby="cta-heading">
+            <div class="cta-content">
+                <h2 id="cta-heading">Ready to Join the CIS Club?</h2>
+                <p>Become a member today and unlock exclusive benefits, networking opportunities, and access to valuable resources.</p>
+                <div class="cta-buttons">
+                    <a href="join.html" class="btn btn-primary">Join Now</a>
+                    <a href="about.html" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-links" aria-labelledby="quick-links-heading">
+            <div class="section-header">
+                <h2 id="quick-links-heading">Quick Links</h2>
+            </div>
+            <div class="links-grid">
+                <a href="resources.html" class="link-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Resources</h3>
+                    <p>Access study materials, past projects, and tutorials</p>
+                </a>
+                <a href="gallery.html" class="link-card">
+                    <i class="fas fa-images"></i>
+                    <h3>Gallery</h3>
+                    <p>View photos from our events and activities</p>
+                </a>
+                <a href="events.html" class="link-card">
+                    <i class="fas fa-calendar-check"></i>
+                    <h3>Event Calendar</h3>
+                    <p>See all upcoming events and workshops</p>
+                </a>
+                <a href="contact.html" class="link-card">
+                    <i class="fas fa-headset"></i>
+                    <h3>Get Help</h3>
+                    <p>Contact our leadership team with questions</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-code"></i>DIU CIS Club</h3>
+                    <p>Connecting and empowering students in Computing and Information Systems.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/diucisclub" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="join.html">Join Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="resources.html">Study Materials</a></li>
+                        <li><a href="resources.html">Past Projects</a></li>
+                        <li><a href="gallery.html">Photo Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+               <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> AB4,7th Floor</li>
+                        <li><i class="fas fa-phone"></i>01639-507665</li>
+                        <li><i class="fas fa-envelope"></i> cisclub@diu.edu.bd</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CIS Club. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a></p>
+                <p>This website is a student project for educational purposes.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-to-top" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="app.js"></script>
+</body>
+</html>
